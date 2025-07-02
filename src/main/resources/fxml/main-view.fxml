@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<TabPane xmlns="http://javafx.com/javafx/11.0.1" xmlns:fx="http://javafx.com/fxml/1" 
+         maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" 
+         prefHeight="600.0" prefWidth="800.0" styleClass="tab-pane-main" 
+         tabClosingPolicy="UNAVAILABLE">
+  <tabs>
+    <Tab styleClass="tab-primary" text="Gestion des Patients">
+      <fx:include source="patient-view.fxml" />
+    </Tab>
+    <Tab styleClass="tab-secondary" text="Gestion des Consultations">
+      <fx:include source="consultation-view.fxml" />
+    </Tab>
+  </tabs>
+</TabPane>
